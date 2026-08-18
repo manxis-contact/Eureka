@@ -1,0 +1,60 @@
+version: eureka_public_v1
+one_global_obligation_dag: true
+plan_mode: receding_horizon_delta
+planning:
+  fixed_depth: false
+  stop_at_information_boundary: true
+  ready_low_multiplier: 1.5
+  ready_high_multiplier: 3.0
+  plan_delta_only: true
+  speculative_through_dynamic_dependency: false
+  control_capsule_only: true
+control_rates:
+  runtime_t0: programmatic
+  local_t1: bounded_macro_agent
+  meta_t2: event_driven
+semantic_events:
+  coalesce_low_priority: true
+  bypass: [CONTRADICTION, VERIFIER_MISMATCH, MERGE_CONFLICT, FINAL_ACCEPTANCE]
+meta_agent:
+  event_driven: true
+  ordinary_scheduler_calls_model: false
+node_modes: [DIRECT, DECOMPOSE, PROMOTE_AGENT, DEFER]
+promotion:
+  task_keyword_features: false
+  min_subtree_nodes: 6
+  require_stable_observation_window: true
+  require_positive_amortization: true
+  demotion_hysteresis_ratio: 0.80
+  lazy_materialization: true
+acceptance:
+  attached_to_obligation_node: true
+  independent_root_shadow: true
+  immutable_root_contract: true
+execution:
+  stream_plan_and_execute: true
+  parallel_only_if_dependencies_allow: true
+  same_derivation_state_continuous: true
+  subtree_abi_on_completion: true
+evolution:
+  enabled: true
+  meta_governed: true
+  continuous_reflection: false
+  require_evolution_lease: true
+  require_diagnosis_receipt: true
+  require_positive_amortization: true
+  max_candidates_default: 3
+  successive_halving: true
+  cheapest_sufficient_layer_first: true
+  mutable_layers: [E0_RUNTIME, E1_PROMPT_OPERATOR, E2_MEMORY_SKILL, E3_TOOL_INTERFACE, E4_STATE_VERIFIER, E5_TOPOLOGY]
+  model_training_requires_explicit_permission: true
+  immutable: [task_contract, root_acceptance, source_policy, evaluation_contract, provenance_policy]
+  rollback_required: true
+  lease_delegation:
+    local_reversible_layers: [E0_RUNTIME, E1_PROMPT_OPERATOR, E2_MEMORY_SKILL]
+    higher_layers_require_meta_approval: true
+method_broker:
+  anonymize_entities: true
+  prefer_primary_sources: true
+  require_method_provenance: true
+  task_label_routing: false

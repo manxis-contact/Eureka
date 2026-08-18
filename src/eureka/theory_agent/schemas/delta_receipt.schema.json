@@ -1,0 +1,17 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "type":"object",
+  "required":["receipt_id","obligation_id","delta","source_refs","evidence_grade","uncertainty_delta","cost"],
+  "properties":{
+    "receipt_id":{"type":"string"},
+    "obligation_id":{"type":"string"},
+    "delta":{"type":"object","properties":{
+      "fact_add":{"type":"array"},"fact_remove":{"type":"array"},"assumption_update":{"type":"array"},"hypothesis_update":{"type":"array"},"obligation_update":{"type":"array"}
+    }},
+    "source_refs":{"type":"array"},
+    "evidence_grade":{"type":"string"},
+    "uncertainty_delta":{"type":"number"},
+    "cost":{"type":"object"},
+    "next_missing_fact_type":{"type":["string","null"]}
+  }
+}

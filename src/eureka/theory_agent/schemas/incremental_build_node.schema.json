@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "V12 Scientific Incremental Build Node",
+  "type": "object",
+  "required": ["node_key","operator_code","semantic_payload_hash","dependency_receipt_hashes","result_type","valid"],
+  "properties": {
+    "node_key": {"type":"string"},
+    "operator_code": {"type":"string"},
+    "semantic_payload_hash": {"type":"string"},
+    "dependency_receipt_hashes": {"type":"array","items":{"type":"string"}},
+    "result_hash": {"type":"string"},
+    "result_type": {"type":"string"},
+    "verification_grade": {"type":"string"},
+    "valid": {"type":"boolean"},
+    "alternative_nonce": {"type":"string"}
+  },
+  "additionalProperties": false
+}

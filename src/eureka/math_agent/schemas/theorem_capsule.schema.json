@@ -1,0 +1,1 @@
+{"schema":"theorem_capsule/v620","required":["id","source","facts"],"fact_required":["id","type","payload","assumptions","domain","provenance"],"generic_fact_types":["object","action","expansion","family","representation","relation","map","bound","equivalence","counterexample","polynomial","matrix","decomposition","recurrence","operator","spectrum","inequality"]}

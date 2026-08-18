@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["lease_id", "snapshot_root", "read_set", "write_set", "obligation_id"],
+  "properties": {
+    "lease_id": {"type": "string"},
+    "snapshot_root": {"type": "string"},
+    "read_set": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "write_set": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "obligation_id": {"type": "string"},
+    "proof_state": {"type": "string"}
+  },
+  "additionalProperties": false
+}

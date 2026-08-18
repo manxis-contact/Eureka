@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "AnytimeVerificationReceipt",
+  "type": "object",
+  "required": [
+    "n",
+    "decision",
+    "lower",
+    "upper",
+    "threshold",
+    "alpha"
+  ],
+  "properties": {
+    "n": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "decision": {
+      "enum": [
+        "CONTINUE",
+        "CERTIFIED_PASS",
+        "CERTIFIED_FAIL",
+        "INCONCLUSIVE"
+      ]
+    },
+    "lower": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "upper": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "threshold": {
+      "type": "number",
+      "minimum": 0,
+      "maximum": 1
+    },
+    "alpha": {
+      "type": "number",
+      "exclusiveMinimum": 0,
+      "maximum": 1
+    },
+    "assumption_contract": {
+      "type": "string"
+    }
+  }
+}

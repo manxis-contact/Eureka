@@ -1,0 +1,22 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": ["claim_id", "context_hash", "certified_supports"],
+  "properties": {
+    "claim_id": {"type": "string"},
+    "context_hash": {"type": "string"},
+    "certified_supports": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["receipt_ids", "certificate_ref"],
+        "properties": {
+          "receipt_ids": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+          "certificate_ref": {"type": "string"}
+        },
+        "additionalProperties": false
+      }
+    }
+  },
+  "additionalProperties": false
+}

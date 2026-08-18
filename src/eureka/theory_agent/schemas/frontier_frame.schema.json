@@ -1,0 +1,14 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "type":"object",
+  "required":["question","open_obligations","active_hypotheses","critical_receipt_ids","uncertainty","budget_left","next_actions"],
+  "properties":{
+    "question":{"type":"string"},
+    "open_obligations":{"type":"array"},
+    "active_hypotheses":{"type":"array","maxItems":4},
+    "critical_receipt_ids":{"type":"array","items":{"type":"string"}},
+    "uncertainty":{"type":"array"},
+    "budget_left":{"type":"object"},
+    "next_actions":{"type":"array","maxItems":5}
+  }
+}

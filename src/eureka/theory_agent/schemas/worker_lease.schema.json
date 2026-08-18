@@ -1,0 +1,14 @@
+{
+  "$schema":"https://json-schema.org/draft/2020-12/schema",
+  "type":"object",
+  "required":["obligation_id","expected_delta_type","input_receipt_ids","max_tokens","max_calls","stop_on"],
+  "properties":{
+    "obligation_id":{"type":"string"},
+    "expected_delta_type":{"type":"string"},
+    "input_receipt_ids":{"type":"array","items":{"type":"string"}},
+    "max_tokens":{"type":"integer","minimum":1},
+    "max_calls":{"type":"integer","minimum":1},
+    "deadline_boundary":{"type":["string","null"]},
+    "stop_on":{"type":"array","items":{"type":"string"}}
+  }
+}

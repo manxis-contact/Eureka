@@ -1,0 +1,66 @@
+\usepackage{fontspec}
+\usepackage{microtype}
+\usepackage{booktabs}
+\usepackage{longtable}
+\usepackage{array}
+\usepackage{ragged2e}
+\usepackage{enumitem}
+\usepackage{fancyhdr}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{hyperref}
+\usepackage{graphicx}
+\usepackage{amsmath,amssymb,mathtools}
+\usepackage{caption}
+\usepackage{float}
+\usepackage{etoolbox}
+\setmainfont{TeXGyrePagella}
+\setsansfont{TeXGyreHeros}
+\definecolor{EurekaBlue}{HTML}{183B73}
+\definecolor{EurekaGreen}{HTML}{57B649}
+\definecolor{EurekaPale}{HTML}{F5FBF3}
+\hypersetup{colorlinks=true,linkcolor=EurekaBlue,citecolor=EurekaBlue,urlcolor=EurekaBlue}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{0.55em}
+\setlist{nosep,leftmargin=1.5em}
+\renewcommand{\arraystretch}{1.13}
+\captionsetup{font=small,labelfont=bf}
+\titleformat{\section}{\Large\bfseries\sffamily\color{EurekaBlue}}{}{0pt}{}
+\titleformat{\subsection}{\large\bfseries\sffamily}{}{0pt}{}
+\titleformat{\subsubsection}{\normalsize\bfseries\sffamily}{}{0pt}{}
+\pagestyle{fancy}
+\fancyhf{}
+\fancyhead[L]{\small\sffamily ManXis - Eureka Research Report}
+\fancyhead[R]{\small\sffamily Scientific Discovery Meta-Agent Architecture}
+\fancyfoot[C]{\thepage}
+\renewcommand{\headrulewidth}{0.3pt}
+\renewcommand{\footrulewidth}{0pt}
+\setlength{\headheight}{14pt}
+\makeatletter
+\renewcommand{\maketitle}{%
+  \thispagestyle{empty}%
+  \noindent\fcolorbox{EurekaGreen}{EurekaPale}{\parbox{0.965\textwidth}{\centering\small\sffamily\textbf{Product Architecture Note:} Eureka is a research sub-architecture of \textbf{Tanglang}, developed by ManXis.}}
+  \vspace{0.8em}
+  \noindent
+  \begin{minipage}[t]{0.79\textwidth}
+    \vspace{0pt}
+    {\raggedright\fontsize{23}{27}\selectfont\bfseries\sffamily\color{EurekaBlue}\@title\par}
+    \vspace{0.45em}
+    {\large\bfseries\sffamily\color{EurekaGreen}ManXis\par}
+    \vspace{0.3em}
+    {\small\sffamily \textbf{Alizer Wong}$^{1,*}$, \textbf{Heng Cui}$^1$, \textbf{Yi Tan}$^2$, \textbf{Xiongchao Zhan}$^3$,\\ \textbf{Liang Lin}$^4$, \textbf{Yuxiang Guo}$^5$, \textbf{Zhaorong Dai}$^6$, \textbf{Zixin Zeng}$^7$, \textbf{Wenyuan Li}$^8$\par}
+  \end{minipage}\hfill
+  \begin{minipage}[t]{0.17\textwidth}
+    \vspace{-0.1em}\raggedleft\includegraphics[width=1.22in]{../assets/manxis_logo.png}
+  \end{minipage}
+  \vspace{0.55em}
+  {\footnotesize\sffamily $^1$ ManXis; $^2$ School of Information Engineering, Guangdong University of Technology;\\ $^3$ School of Automation, Guangdong University of Technology; $^4$ School of Artificial Intelligence, South China Normal University;\\ $^5$ Shanghai Jiao Tong University; $^6$ Pratt School of Engineering, Duke University;\\ $^7$ School of Computer Science and Technology, Guangdong University of Technology; $^8$ Hokkaido University.\par}
+  \vspace{0.35em}
+  {\scriptsize\sffamily
+  $^*$Correspondence: \href{mailto:contact@manxis.org}{contact@manxis.org}.\\
+  Code: \url{https://github.com/manxis-contact/Eureka}\par}
+  \vspace{0.5em}
+  {\small\sffamily Research Report \hfill August 2026\par}
+  \vspace{0.5em}\par\noindent{\color{EurekaGreen}\rule{\textwidth}{1.5pt}}\vspace{0.65em}
+}
+\makeatother

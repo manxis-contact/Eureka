@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use Eureka in academic work, please cite the associated report."
+title: "Eureka: Task-Conditioned Meta-Agent Orchestration for Scientific Discovery"
+type: software
+version: 1.0.0
+date-released: 2026-08-18
+repository-code: "https://github.com/manxis-contact/Eureka"
+authors:
+  - family-names: Wong
+    given-names: Alizer
+    affiliation: ManXis
+  - family-names: Cui
+    given-names: Heng
+    affiliation: ManXis
+  - family-names: Tan
+    given-names: Yi
+    affiliation: School of Information Engineering, Guangdong University of Technology
+  - family-names: Zhan
+    given-names: Xiongchao
+    affiliation: School of Automation, Guangdong University of Technology
+  - family-names: Lin
+    given-names: Liang
+    affiliation: School of Artificial Intelligence, South China Normal University
+  - family-names: Guo
+    given-names: Yuxiang
+    affiliation: Shanghai Jiao Tong University
+  - family-names: Dai
+    given-names: Zhaorong
+    affiliation: Pratt School of Engineering, Duke University
+  - family-names: Zeng
+    given-names: Zixin
+    affiliation: School of Computer Science and Technology, Guangdong University of Technology
+  - family-names: Li
+    given-names: Wenyuan
+    affiliation: Hokkaido University

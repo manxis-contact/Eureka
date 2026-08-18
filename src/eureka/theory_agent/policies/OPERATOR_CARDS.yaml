@@ -1,0 +1,11 @@
+version: v11_generic_operator_cards
+cards:
+  DERIVE: "Derive the current obligation from loaded evidence. State assumptions/result or the exact blocker. Return only the requested delta."
+  FALSIFY: "Try to break the current claim with a minimal, boundary, adversarial or exact counterexample. Return witness or a scoped negative receipt."
+  HYPOTHESIZE: "Propose one challenger addressing the named unresolved uncertainty. Encode only assumption/prediction differences and a discriminator."
+  ASSUMPTION_AUDIT: "Test necessity of one named assumption by remove/weaken/strengthen perturbations. Return the verified change in obligation status."
+  REPRESENTATION_TEST: "Check whether the current conclusion survives an equivalent representation/reparameterization. Report invariant result or exact dependence."
+  DISCRIMINATE: "Choose/derive a test whose outcomes separate the loaded hypotheses. Prefer the cheapest verifiable discriminator."
+  EXPERIMENT: "Design the smallest experiment/calculation that can close the named uncertainty, with observable outcome and acceptance rule."
+  VERIFY: "Independently audit the finalist claim/evidence chain. Search for missing assumptions, invalid inference, counterexample or unsupported novelty."
+  SOURCE_TRIAGE: "Extract only fields relevant to the named missing-fact types and emit source receipts with scope/provenance/cutoff."

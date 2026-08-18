@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "V12 Durable Scientific Delta IR",
+  "type": "object",
+  "required": ["status","obligation_id","result_type"],
+  "properties": {
+    "status": {"enum":["VERIFIED_DELTA","CERTIFYING_NEGATIVE","INSUFFICIENT","OPEN"]},
+    "obligation_id": {"type":"string"},
+    "result_type": {"type":"string"},
+    "result_payload": {},
+    "assumption_ids": {"type":"array","items":{"type":"string"}},
+    "dependency_receipt_ids": {"type":"array","items":{"type":"string"}},
+    "source_refs": {"type":"array","items":{"type":"string"}},
+    "certificate_ref": {"type":"string"},
+    "new_open_ids": {"type":"array","items":{"type":"string"}},
+    "uncertainty_delta": {"type":"number"}
+  },
+  "additionalProperties": false
+}

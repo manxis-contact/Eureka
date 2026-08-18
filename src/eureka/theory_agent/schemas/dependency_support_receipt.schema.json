@@ -1,0 +1,43 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DependencySupportReceipt",
+  "type": "object",
+  "required": [
+    "node_id",
+    "dependency_superset",
+    "used_support",
+    "support_grade"
+  ],
+  "properties": {
+    "node_id": {
+      "type": "string"
+    },
+    "dependency_superset": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "used_support": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "support_grade": {
+      "enum": [
+        "PROOF_CHECKED",
+        "SOLVER_TRACE_EXACT",
+        "PROGRAM_TRACE_EXACT",
+        "SCHEMA_PROVENANCE_EXACT",
+        "TOOL_TRACE_EXACT",
+        "UNCERTIFIED"
+      ]
+    },
+    "certificate_ref": {
+      "type": "string"
+    }
+  }
+}

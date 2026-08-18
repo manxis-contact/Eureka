@@ -1,0 +1,3 @@
+from __future__ import annotations
+POLICY={'initial_parallel_queries':2,'common_path_followup_queries':1,'fallback_followup_query_cap':1,'outer_model_roundtrips_per_retrieval_cascade_target':1,'deterministic_operator_model_calls':0,'max_frontier_delta_estimated_tokens_tokens':64,'max_model_visible_claims_per_flush':10,'serendipity_pointer_slots_per_new_source':1,'serendipity_detail_reads_default':0,'verification':'decision-impact + progressive','broad_ideation':'only after exact closure stalls or contradiction pressure rises','stale_branch_restart_after_failed_model_attempts':2}
+def policy():return dict(POLICY)

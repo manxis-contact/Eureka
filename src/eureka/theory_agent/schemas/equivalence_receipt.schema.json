@@ -1,0 +1,28 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "CertifiedEquivalenceReceipt",
+  "type": "object",
+  "required": [
+    "left_id",
+    "right_id",
+    "context_key",
+    "certificate_ref"
+  ],
+  "properties": {
+    "left_id": {
+      "type": "string"
+    },
+    "right_id": {
+      "type": "string"
+    },
+    "context_key": {
+      "type": "string"
+    },
+    "certificate_ref": {
+      "type": "string"
+    },
+    "validity_scope": {
+      "type": "string"
+    }
+  }
+}

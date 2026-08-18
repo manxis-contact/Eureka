@@ -1,0 +1,33 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "required": [
+    "claim_id",
+    "claim",
+    "claim_level",
+    "assumptions",
+    "evidence",
+    "counterevidence",
+    "uncertainties",
+    "next_highest_information_action",
+    "source_provenance",
+    "cost"
+  ],
+  "properties": {
+    "claim_id": {"type": "string"},
+    "claim": {"type": "string"},
+    "claim_level": {"enum": ["QUESTION", "HYPOTHESIS", "LEMMA", "THEOREM", "MECHANISM_CANDIDATE", "THEORY_CANDIDATE"]},
+    "assumptions": {"type": "array", "items": {"type": "string"}},
+    "evidence": {"type": "array"},
+    "counterevidence": {"type": "array"},
+    "uncertainties": {"type": "array", "items": {"type": "string"}},
+    "negative_results": {"type": "array"},
+    "exact_certificate": {},
+    "counterexample": {},
+    "novelty_status": {"type": "string"},
+    "next_highest_information_action": {"type": "string"},
+    "source_provenance": {"type": "array"},
+    "cost": {"type": "object"},
+    "supersedes": {"type": "array", "items": {"type": "string"}}
+  }
+}

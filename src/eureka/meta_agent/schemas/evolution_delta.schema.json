@@ -1,0 +1,1 @@
+{"type":"object","required":["subtree_id","status"],"properties":{"subtree_id":{"type":"string"},"status":{"enum":["PROPOSED","TESTING","PROMOTED","REJECTED","ROLLED_BACK","NO_CHANGE"]},"mutation_ids":{"type":"array"},"winner":{"type":["string","null"]},"receipts":{"type":"array"},"architecture_delta":{"type":"object"}}}
