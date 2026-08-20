@@ -4,7 +4,8 @@
 
 > **Product architecture note.** Eureka is a research sub-architecture of **Tanglang**, developed by **ManXis**.
 
-**Paper:** *Eureka: Task-Conditioned Meta-Agent Orchestration for Scientific Discovery*  
+**Paper:** [Eureka: Task-Conditioned Meta-Agent Orchestration for Scientific Discovery](https://arxiv.org/abs/2608.19047)  
+**arXiv:** https://arxiv.org/abs/2608.19047  
 **Repository:** https://github.com/manxis-contact/Eureka
 
 ## Authors
