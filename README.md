@@ -1,3 +1,12 @@
+---
+tags:
+- meta-agent
+- scientific-discovery
+- llm-agents
+- orchestration
+- long-horizon-tasks
+- research
+---
 # Eureka
 
 **Eureka** is a task-conditioned Meta-Agent architecture for long-horizon scientific discovery. This repository contains the paper-aligned public implementation of the orchestration runtime, task-conditioned specialized-agent components, schemas, and reproducibility utilities.

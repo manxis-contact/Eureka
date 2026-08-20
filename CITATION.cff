@@ -33,3 +33,27 @@ authors:
   - family-names: Li
     given-names: Wenyuan
     affiliation: Hokkaido University
+preferred-citation:
+  type: article
+  title: "Eureka: Task-Conditioned Meta-Agent Orchestration for Scientific Discovery"
+  url: "https://arxiv.org/abs/2608.19047"
+  year: 2026
+  authors:
+  - family-names: Wong
+    given-names: Alizer
+  - family-names: Cui
+    given-names: Heng
+  - family-names: Tan
+    given-names: Yi
+  - family-names: Zhan
+    given-names: Xiongchao
+  - family-names: Lin
+    given-names: Liang
+  - family-names: Guo
+    given-names: Yuxiang
+  - family-names: Dai
+    given-names: Zhaorong
+  - family-names: Zeng
+    given-names: Zixin
+  - family-names: Li
+    given-names: Wenyuan

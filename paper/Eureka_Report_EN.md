@@ -14,6 +14,7 @@ $^7$ School of Computer Science and Technology, Guangdong University of Technolo
 $^8$ Hokkaido University
 
 $^*$ **Corresponding author:** Alizer Wong, contact@manxis.org  
+**Homepage:** https://manxis-website.netlify.app  
 **Code:** https://github.com/manxis-contact/Eureka
 
 > **Product Architecture Note.** Eureka is a research sub-architecture of **Tanglang**, developed by ManXis.
