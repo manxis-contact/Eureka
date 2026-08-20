@@ -7,7 +7,19 @@ tags:
 - long-horizon-tasks
 - research
 ---
-# Eureka
+<p align="center">
+  <img src="assets/manxis_logo.png" width="170" alt="ManXis">
+</p>
+
+<h1 align="center">Eureka</h1>
+
+<p align="center"><strong>Task-Conditioned Meta-Agent Orchestration for Scientific Discovery</strong></p>
+
+<p align="center">
+  <a href="https://arxiv.org/abs/2608.19047"><img src="https://img.shields.io/badge/Paper-arXiv%202608.19047-B31B1B" alt="arXiv paper"></a>
+  <a href="https://huggingface.co/manxis-contact/Eureka"><img src="https://img.shields.io/badge/%F0%9F%A4%97-Hugging%20Face-FFD21E" alt="Hugging Face"></a>
+  <a href="https://manxis-website.netlify.app"><img src="https://img.shields.io/badge/Team-ManXis-57B649" alt="ManXis homepage"></a>
+</p>
 
 **Eureka** is a task-conditioned Meta-Agent architecture for long-horizon scientific discovery. This repository contains the paper-aligned public implementation of the orchestration runtime, task-conditioned specialized-agent components, schemas, and reproducibility utilities.
 

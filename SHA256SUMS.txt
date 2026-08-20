@@ -9,7 +9,7 @@ a5dd9e97a48df6fad42de9bfa1b3f61bf88eec428d05cad2632beea0764955c9  ./paper/Eureka
 9b6c7e864de4e52afd280c4876b08191fb5bf9c786398320e28eacf9b729bb9b  ./paper/Eureka_Report_EN.pdf
 f7f3e5bad79f6a466537ba6c80f054135edb670a8a1d48ecdf5d498207d7c700  ./paper/references.bib
 de785210c7cd75b87ec405461a28132ea421e0f6f006d06c9d0e8cea9266727d  ./pyproject.toml
-cae3bec33a5ed149ff2ff3ccff46fdda7aaaf2eb9a66c3a941d92783847af8a6  ./README.md
+30d992a45009a49a4587f2bc02f293611aaf4b6252292e32d6152f82a7f20776  ./README.md
 a5a94a20fab0367a623ae3b2e01f9b3080c94d959966a6ffae1c5d487c88d05a  ./REPOSITORY_URL.txt
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./src/eureka/__init__.py
 e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855  ./src/eureka/math_agent/__init__.py
